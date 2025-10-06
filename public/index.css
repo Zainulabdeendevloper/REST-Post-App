@@ -1,0 +1,142 @@
+/* 🌙 ThreadX - Home Page Styling */
+
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: #000;
+    color: #e7e9ea;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* --- Header --- */
+header {
+    width: 100%;
+    max-width: 650px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    border-bottom: 1px solid #2f3336;
+    position: sticky;
+    top: 0;
+    background: rgba(0, 0, 0, 0.85);
+    backdrop-filter: blur(10px);
+    z-index: 10;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo {
+    width: 32px;
+    height: 32px;
+    filter: invert(1);
+}
+
+.brand {
+    font-size: 1.3rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+/* --- New Post Button --- */
+.new-post-btn {
+    background: #1d9bf0;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.2s ease;
+}
+
+.new-post-btn:hover {
+    background: #1a8cd8;
+}
+
+/* --- Posts Container --- */
+.posts {
+    width: 100%;
+    max-width: 600px;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* --- Individual Post --- */
+.post {
+    background: #16181c;
+    border: 1px solid #2f3336;
+    border-radius: 15px;
+    padding: 15px 20px;
+    transition: 0.3s ease;
+}
+
+.post:hover {
+    background: #1d1f23;
+}
+
+.user {
+    color: #e7e9ea;
+    font-size: 1rem;
+    margin: 0;
+}
+
+.content {
+    color: #cfd1d2;
+    margin: 8px 0 15px;
+    font-size: 0.95rem;
+    line-height: 1.4;
+}
+
+/* --- Post Buttons --- */
+.actions {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.actions a,
+.actions button {
+    background: transparent;
+    color: #1d9bf0;
+    border: none;
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: 0.2s ease;
+    padding: 6px 10px;
+    border-radius: 6px;
+}
+
+.actions a:hover,
+.actions button:hover {
+    background: rgba(29, 155, 240, 0.1);
+}
+
+.delete-btn {
+    color: #f4212e;
+}
+
+.delete-btn:hover {
+    background: rgba(244, 33, 46, 0.1);
+}
+
+.delete-form {
+    display: inline;
+}
+
+/* --- No Posts Message --- */
+.no-posts {
+    text-align: center;
+    color: #71767b;
+    font-size: 0.95rem;
+    margin-top: 40px;
+}

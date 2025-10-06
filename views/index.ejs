@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ThreadX — Home</title>
+    <link rel="stylesheet" href="/index.css">
+</head>
+
+<body>
+    <header>
+        <div class="nav">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlpbRpgsSl5Z8i4dvWcqE8pacnz61hckzyxA&s" alt="X Logo" class="logo">
+            <h1 class="brand">ThreadX</h1>
+        </div>
+        <a href="/posts/new" class="new-post-btn">+ Create Post</a>
+    </header>
+
+    <main class="posts">
+        <% if (posts.length === 0) { %>
+            <p class="no-posts">No posts yet. Be the first to share your thoughts!</p>
+        <% } else { %>
+            <% for (let post of posts) { %>
+                <div class="post">
+                    <h3 class="user">@<%= post.username %></h3>
+                    <p class="content"><%= post.content %></p>
+
+                    <div class="actions">
+                        <a href="/posts/<%= post.id %>" class="view-post-btn">View</a>
+                        <a href="/posts/<%= post.id %>/edit" class="edit-btn">Edit</a>
+                        <form method="post" action="/posts/<%= post.id %>?_method=DELETE" class="delete-form">
+                            <button class="delete-btn">Delete</button>
+                        </form>
+                    </div>
+                </div>
+            <% } %>
+        <% } %>
+    </main>
+</body>
+
+</html>

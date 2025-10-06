@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Edit Post • ThreadX</title>
+  <link rel="stylesheet" href="/edit.css">
+</head>
+<body>
+  <header>
+    <a href="/posts" class="back-btn">Back</a>
+    <h1>Edit Post</h1>
+  </header>
+
+  <main>
+    <div class="edit-container">
+      <div class="post-meta">
+        <p class="post-id">🆔 Post ID: <span><%= post.id %></span></p>
+        <p class="post-username">👤 Username: <span>@<%= post.username %></span></p>
+      </div>
+
+      <form method="POST" action="/posts/<%= post.id %>?_method=PATCH" class="edit-form">
+        <textarea name="content" required><%= post.content %></textarea>
+        <button type="submit">💾 Save Changes</button>
+      </form>
+    </div>
+  </main>
+</body>
+</html>
